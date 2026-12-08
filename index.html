@@ -124,7 +124,10 @@
     .contact { margin-top: 24px; padding: 18px 16px 14px; border: 1px solid var(--line); border-radius: 19px; background: rgba(246, 235, 219, .52); }
     .contact-title { display: flex; align-items: center; gap: 9px; margin: 0 0 12px; font-size: 13px; font-weight: 800; }
     .pin { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 9px; color: var(--gold); background: rgba(193,122,39,.12); }
-    .address { margin: 0 0 13px 36px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .address { margin: 0 0 12px 36px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .map-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 14px 36px; padding: 9px 13px; border: 1px solid rgba(193,122,39,.35); border-radius: 999px; color: var(--ink); background: var(--paper-strong); box-shadow: var(--card-shadow); font-size: 12px; font-weight: 800; text-decoration: none; transition: transform .2s, border-color .2s, background .2s; }
+    .map-button:hover { transform: translateY(-2px); border-color: var(--gold); background: rgba(193,122,39,.1); }
+    .map-button svg { width: 16px; height: 16px; color: var(--gold); }
     .phone-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .phone-item { display: flex; align-items: center; gap: 2px; min-width: 0; }
     .phone {
@@ -220,6 +223,7 @@
       <section class="contact" aria-labelledby="contact-title">
         <h2 class="contact-title" id="contact-title"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.8"/></svg></span>Visit or call us</h2>
         <p class="address">Hanuman Mandir, CC Road, Deoria</p>
+        <a class="map-button" href="https://share.google/iFY2WJgmAx5D4RWcB" target="_blank" rel="noopener noreferrer" aria-label="Open Shanu Readymade Centre location in Google Maps"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>Open Map <span aria-hidden="true">↗</span></a>
         <div class="phone-list">
           <div class="phone-item"><a class="phone" href="tel:+919889982839"><span>☎ 98899 82839</span></a><button class="copy" type="button" data-copy="9889982839" aria-label="Copy phone number 9889982839" title="Copy number"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
           <div class="phone-item"><a class="phone" href="tel:+919453814654"><span>☎ 94538 14654</span></a><button class="copy" type="button" data-copy="9453814654" aria-label="Copy phone number 9453814654" title="Copy number"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
